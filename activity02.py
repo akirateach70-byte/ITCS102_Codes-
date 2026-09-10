@@ -1,0 +1,1 @@
+print("Hello World, Hello Philippines ..Except sa mga corrupt dyan")

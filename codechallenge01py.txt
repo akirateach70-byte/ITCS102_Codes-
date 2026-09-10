@@ -1,0 +1,3 @@
+#Code Challenge 01
+
+print("\t\t\t\t\t\t\t\t\t\t*\n\t\t\t\t\t\t\t\t\t*\t\t*\n\t\t\t\t\t\t\t\t*\t\t\t\t*\n\t\t\t\t\t\t\t*\t\t\t\t\t\t*\n\t\t\t\t\t\t*\t\t\t\"My Name Is" \t\t*\n\t\t\t\t\t*\t\t\t\t\t\t\t\t\t\t*")
