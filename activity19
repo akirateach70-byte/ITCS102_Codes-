@@ -1,0 +1,12 @@
+
+isExpensive = True
+
+while isExpensive == True:
+    x = bool(input("Is the gas price still expensive? (TRUE / FALSE )"))
+
+    if x == True:
+         print("Continuing loop")
+         continue
+
+    else:
+         break
